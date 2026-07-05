@@ -1,0 +1,4 @@
+invoice_number,date,vendor,total_due,source_file
+INV-1001,2026-05-14,NorthWind Supplies Lda.,"15,252.00 EUR",invoice_1001.pdf
+INV-1002,2026-05-22,Aveiro Concrete Works,"3,813.62 EUR",invoice_1002.pdf
+INV-1003,2026-06-01,Lisboa Electrical Systems,"10,762.50 EUR",invoice_1003.pdf
